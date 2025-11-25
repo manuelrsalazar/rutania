@@ -1,0 +1,57 @@
+[
+  {
+    "model": "items.item",
+    "pk": "item1",
+    "fields": {
+      "title": "Película: La Estrella Perdida",
+      "tags": ["sci-fi", "adventure"],
+      "price": 10.0,
+      "rating": 4.5,
+      "metadata": { "duration": 120 }
+    }
+  },
+  {
+    "model": "items.item",
+    "pk": "item2",
+    "fields": {
+      "title": "Libro: Aprendiendo Python",
+      "tags": ["education", "programming"],
+      "price": 25.0,
+      "rating": 4.7,
+      "metadata": { "pages": 350 }
+    }
+  },
+  {
+    "model": "items.item",
+    "pk": "item3",
+    "fields": {
+      "title": "Restaurante: Sabor Andino",
+      "tags": ["food", "local"],
+      "price": 15.0,
+      "rating": 4.2,
+      "metadata": { "distance_km": 2 }
+    }
+  },
+  {
+    "model": "items.item",
+    "pk": "item4",
+    "fields": {
+      "title": "Ruta: Caminata Miraflores",
+      "tags": ["outdoor", "sport"],
+      "price": 0.0,
+      "rating": 4.9,
+      "metadata": { "duration_min": 90 }
+    }
+  },
+  {
+    "model": "items.item",
+    "pk": "item5",
+    "fields": {
+      "title": "Curso: Redes Neuronales Básicas",
+      "tags": ["education", "ai"],
+      "price": 50.0,
+      "rating": 4.8,
+      "metadata": { "hours": 30 }
+    }
+  }
+]
